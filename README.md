@@ -1,5 +1,11 @@
 # 💻 Portfólio — Raphael Procópio
 
+## 🌐 Acesse o portfólio
+
+**Link público:** https://raphaelvimieiro.github.io/portfolio_/
+
+A versão mais recente do portfólio está publicada via **GitHub Pages**, a partir da pasta [`docs/`](docs/). O projeto foi desenvolvido em **C# (.NET 10, ASP.NET Core Minimal API)** com **Angular 20** (componentes standalone e signals via CDN, sem etapa de build).
+
 Este repositório contém o **portfólio pessoal de Raphael Procópio**, desenvolvido como um projeto web para apresentar informações profissionais, habilidades e formas de contato.
 
 O projeto também faz parte da minha evolução como estudante de **Análise e Desenvolvimento de Sistemas (ADS)** e como desenvolvedor em formação.
